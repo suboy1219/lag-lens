@@ -2,6 +2,8 @@
 
 竖版 9:16 成片，中英各一套，均为 1080 × 1920 / 30 fps / H.264 + AAC。
 
+制作流程、编码参数和复用方法见 [docs/video-production-guide.md](../docs/video-production-guide.md)。
+
 ## 目录
 
 ```
