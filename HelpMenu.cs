@@ -63,6 +63,7 @@ internal static class HelpMenu
             }
         };
         help.DropDownItems.Add("使用说明", null, (_, _) => Open(UpdateService.ProjectUrl + "#readme"));
+        help.DropDownItems.Add("GitHub 项目主页", null, (_, _) => Open(UpdateService.ProjectUrl));
         help.DropDownItems.Add(check);
         help.DropDownItems.Add("关于", null, (_, _) => Forms.MessageBox.Show(
             $"LagLens {UpdateService.CurrentVersion.ToString(3)}\n\n{UpdateService.ProjectUrl}",
