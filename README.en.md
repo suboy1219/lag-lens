@@ -28,6 +28,7 @@ So LagLens samples every second, keeps the last 60 seconds in memory, and record
 - **No popups, ever**: it never steals focus, it only changes the tray color
 - **Automatic incident log**: freezes and sustained high pressure are written to disk; the panel shows the latest three
 - **Click to locate**: click any incident to open the culprit's folder in Explorer with the exe selected
+- **Help and updates**: tray menu → Help provides the user guide, GitHub project page, manual update check, and About
 - **Start with Windows**, plus a shortcut to Resource Monitor
 
 ## Screenshots
@@ -159,4 +160,4 @@ Everything stays in local memory and `%LOCALAPPDATA%\LagLens\`. No network acces
 
 ## Check for updates
 
-Right-click the system tray icon and choose **Help → Check for updates** (帮助 → 检测更新). The app compares its version with the latest stable GitHub release and offers to open the release page when an update is available. It also reports missing releases and connection errors.
+Right-click the system tray icon and choose **Help → Check for updates** (帮助 → 检测更新). The app compares its version with the latest stable GitHub release and offers to open the release page when an update is available. It also reports missing releases and connection errors. **Help → GitHub project page** opens the source repository directly.
