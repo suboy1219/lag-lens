@@ -1,6 +1,6 @@
 # LagLens
 
-官网: [https://suboy1219.github.io/suboy](https://suboy1219.github.io/suboy)
+**Project website:** [English](https://suboy1219.github.io/suboy/en/tools/lag-lens/) · [简体中文](https://suboy1219.github.io/suboy/tools/lag-lens/)
 
 A tiny Windows tray app for the moment your PC suddenly stutters. Click the tray icon and it tells you **who** is hogging the machine and **whether the CPU or the disk** is the bottleneck.
 
