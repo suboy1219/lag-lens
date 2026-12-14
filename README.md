@@ -2,7 +2,8 @@
 
 **LagLens is a Windows performance and lag monitor that records CPU, disk and memory activity and helps identify resource-intensive processes when a slowdown occurs.**
 
-官网: [https://suboy1219.github.io/suboy](https://suboy1219.github.io/suboy)
+**项目介绍 / Project website:** [简体中文](https://suboy1219.github.io/suboy/tools/lag-lens/) · [English](https://suboy1219.github.io/suboy/en/tools/lag-lens/)
+
 
 常驻 Windows 托盘的小工具。电脑突然卡的时候点一下托盘图标，直接告诉你**是谁**在吃资源、**是 CPU 还是硬盘**扛不住了。
 
